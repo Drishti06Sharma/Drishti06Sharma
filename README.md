@@ -1,88 +1,96 @@
-# 👩‍💻 Drishti Sharma
+# 👋 Hi, I'm Drishti Sharma
 
-**Computer Science Student | Aspiring Software Developer**
-*C • Python • Linux*
+### Computer Science Student | Aspiring Software Developer
 
----
-
-## 👤 Profile
-
-I am a motivated Computer Science student with a strong interest in programming, problem-solving, and continuous learning. My work primarily focuses on C programming, Python development, and Linux fundamentals. This GitHub profile showcases my practice work, lab assignments, learning resources, and project ideas.
+Passionate about building strong programming fundamentals through **C, Python, Linux, and Data Structures & Algorithms (DSA)**. I enjoy solving problems, learning new technologies, and building projects that strengthen my software development skills.
 
 ---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-OS-black?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-Version_Control-red?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-Code_Hosting-lightgrey?style=for-the-badge)
+* 🎓 Computer Science Student
+* 💻 Focused on C, Python, Linux & DSA
+* 🌱 Currently learning Data Structures, Shell Scripting, and Git
+* 🔥 Maintaining a consistent GitHub coding streak
+* 🤝 Open to Freelance Opportunities, Collaborations, and Open Source Contributions
+* 📍 Always learning and improving through hands-on coding
+
+---
+
+## 🛠️ Tech Stack
+
+![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge\&logo=c)
+![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge\&logo=python)
+![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge\&logo=linux)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
 
 ---
 
-## 📂 Repositories
-
-### 🐍 Python
-
-* 🔗 [PYTHON (Private)](https://github.com/Drishti06Sharma/PYTHON)
-  Personal Python practice programs, exercises, and small experiments.
-
-* 🔗 [100-days-of-code (Public)](https://github.com/Drishti06Sharma/100-days-of-code)
-  Daily coding challenge solutions using Python and C to build consistency.
-
----
+## 📂 Featured Repositories
 
 ### 💻 C Programming
 
-* 🔗 [Drishti06Sharma (Public)](https://github.com/Drishti06Sharma/Drishti06Sharma)
-  Core C programs, logic-building exercises, and practice problems.
+* **Drishti06Sharma** – C programming fundamentals, logic-building exercises, and practice programs.
 
-* 🔗 [C_LAB_FILES (Public)](https://github.com/Drishti06Sharma/C_LAB_FILES)
-  College lab assignments and academic C programs.
+### 🧠 Data Structures & Algorithms
 
----
+* **DSA** – Fundamental Data Structures and Algorithms implemented in C.
+* **DSA-100-days-of-code** – Daily DSA practice to improve coding consistency and problem-solving skills.
 
-### 🐧 Linux & Shell Scripting
+### 🐍 Python
 
-* 🔗 [LINUX (Public)](https://github.com/Drishti06Sharma/LINUX)
-  Linux commands practice and basic shell scripting examples.
+* **100-days-of-code** – Daily coding challenges and programming exercises.
+* **PYTHON** *(Private)* – Personal Python practice and mini projects.
 
-* 🔗 [Linux_Learning (Public)](https://github.com/Drishti06Sharma/Linux_Learning)
-  Question-based repository to learn Linux from basic to advanced level.
+### 🐧 Linux
 
----
-
-### 🚧 Project Ideas
-
-* 🔗 [PROJECT-IDEAS.. (Private)](https://github.com/Drishti06Sharma/PROJECT-IDEAS..)
-  Collection of future software project ideas and concepts.
+* **LINUX** – Linux commands, shell scripting, and command-line practice.
+* **Linux_Learning** – Structured Linux learning repository from beginner to advanced concepts.
 
 ---
 
-## 📈 Current Focus
+## 🌱 Currently Working On
 
-* 📌 Strengthening programming fundamentals
-* 🧠 Practicing problem-solving regularly
-* 🛠️ Building small projects
+* Strengthening Programming Fundamentals
+* Data Structures & Algorithms
+* Linux & Shell Scripting
+* Building Practical Projects
+* Maintaining a Daily GitHub Streak
 
 ---
 
-## 🎯 Career Goals
+## 🎯 Goals
 
-* Become a skilled software developer
+* Become a Skilled Software Developer
+* Build Real-World Applications
 * Master Data Structures & Algorithms
-* Build real-world applications
-* Contribute to open-source projects
+* Contribute to Open Source
+* Secure a Software Development Internship
+
+---
+
+## 🤝 Open To
+
+* 💼 Freelance Opportunities
+* 🤝 Technical Collaborations
+* 🌍 Open Source Contributions
+* 👨‍💻 Student Developer Communities
 
 ---
 
 ## 📊 GitHub Stats
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Drishti06Sharma)
-![Drishti's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true\&theme=default)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma\&layout=compact)
 
 ---
 
-✨ Thank you for visiting my profile. Feel free to explore my repositories and connect!
+### 📫 Let's Connect
+
+I'm always excited to learn, collaborate, and work on meaningful projects. If you're interested in collaborating, discussing ideas, or exploring freelance opportunities, feel free to connect.
+
+⭐ Thank you for visiting my GitHub profile!
