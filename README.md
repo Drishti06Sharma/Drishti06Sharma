@@ -1,81 +1,67 @@
 # 👋 Hi, I'm Drishti Sharma
 
-### B.Tech CSE (AI & ML) Student at UPES | Exploring AI, Machine Learning & Cybersecurity
+### B.Tech CSE (AI & ML) Student at UPES
 
-I am a Computer Science student passionate about building strong programming fundamentals and exploring emerging technologies. I am currently strengthening my skills in **Python, C, Linux, Data Structures & Algorithms, and Machine Learning** through consistent learning and hands-on practice.
+I am a Computer Science student interested in **Artificial Intelligence, Machine Learning, Cybersecurity, and Software Development**.
 
----
-
-## 🚀 About Me
-
-* 🎓 B.Tech Computer Science & Engineering (AI & ML) Student at UPES
-* 💻 Building a strong foundation in Python, C, Linux & Data Structures
-* 🤖 Exploring Artificial Intelligence, Machine Learning & Cybersecurity
-* 🐧 Learning Linux, Shell Scripting, Git & GitHub
-* 🔥 Consistently practicing coding and problem-solving
-* 🌱 Interested in hands-on projects and continuous learning
-* 🤝 Open to technical collaborations and open-source contributions
+I enjoy learning through hands-on practice and building a strong foundation in **Python, C, Linux, Shell Scripting, Git, and Data Structures & Algorithms**.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
-![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge\&logo=c)
-![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge\&logo=python)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge\&logo=linux)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+- Python
+- C
+- Linux
+- Shell Scripting
+- Git & GitHub
+- Data Structures & Algorithms
+- Artificial Intelligence & Machine Learning
 
 ---
 
 ## 📂 Featured Repositories
 
-### 💻 C Programming
+💻 **[C Programming](https://github.com/Drishti06Sharma/Drishti06Sharma)**  
+Programming fundamentals, logic-building exercises, and practice programs.
 
-* **Drishti06Sharma** – C programming fundamentals, logic-building exercises, and practice programs.
+🧠 **[Data Structures & Algorithms](https://github.com/Drishti06Sharma/DSA)**  
+Fundamental Data Structures and Algorithms implemented in C.
 
-### 🧠 Data Structures & Algorithms
+🔥 **[DSA 100 Days of Code](https://github.com/Drishti06Sharma/DSA-100-days-of-code)**  
+Daily DSA practice focused on consistency and problem-solving.
 
-* **DSA** – Fundamental Data Structures and Algorithms implemented in C.
-* **DSA-100-days-of-code** – Daily DSA practice focused on consistency and problem-solving.
+🐍 **[100 Days of Code](https://github.com/Drishti06Sharma/100-days-of-code)**  
+Daily coding challenges and programming exercises.
 
-### 🐍 Python
+🐧 **[Linux](https://github.com/Drishti06Sharma/LINUX)**  
+Linux commands, shell scripting, and command-line practice.
 
-* **100-days-of-code** – Daily coding challenges and programming exercises.
-
-### 🐧 Linux & Shell Scripting
-
-* **LINUX** – Linux commands, shell scripting, and command-line practice.
-* **Linux_Learning** – Structured learning repository covering Linux concepts and practical command-line usage.
+📚 **[Linux Learning](https://github.com/Drishti06Sharma/Linux_Learning)**  
+Structured Linux learning from basic to advanced concepts.
 
 ---
 
 ## 🌱 Currently Learning
 
-* Artificial Intelligence & Machine Learning
-* Data Structures & Algorithms
-* Linux & Shell Scripting
-* Python
-* Git & GitHub
-* Cybersecurity Fundamentals
+- Artificial Intelligence & Machine Learning
+- Data Structures & Algorithms
+- Linux & Shell Scripting
+- Cybersecurity Fundamentals
 
 ---
 
 ## 🎯 Goals
 
-* Build strong programming and problem-solving skills
-* Develop practical AI/ML projects
-* Explore Cybersecurity and emerging technologies
-* Contribute to open-source projects
-* Gain practical industry experience through internships
+To continuously improve my technical skills, build practical projects, contribute to open-source, and gain industry experience through internships.
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true\&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma\&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma&layout=compact&theme=default)
 
 ---
 
@@ -84,4 +70,3 @@ I am a Computer Science student passionate about building strong programming fun
 I am always open to learning, collaborating on technical projects, and connecting with fellow developers and technology enthusiasts.
 
 ⭐ Thanks for visiting my profile!
-
