@@ -1,72 +1,98 @@
+
 # 👋 Hi, I'm Drishti Sharma
 
-### B.Tech CSE (AI & ML) Student at UPES
+### B.Tech CSE (AI & ML) Student | Aspiring Software Developer
 
-I am a Computer Science student interested in **Artificial Intelligence, Machine Learning, Cybersecurity, and Software Development**.
-
-I enjoy learning through hands-on practice and building a strong foundation in **Python, C, Linux, Shell Scripting, Git, and Data Structures & Algorithms**.
+Passionate about building strong programming fundamentals through **C, Python, Linux, and Data Structures & Algorithms (DSA)**. I enjoy solving problems, learning new technologies, and building projects that strengthen my software development skills.
 
 ---
 
-## 🛠️ Skills
+## 🚀 About Me
 
-- Python
-- C
-- Linux
-- Shell Scripting
-- Git & GitHub
-- Data Structures & Algorithms
-- Artificial Intelligence & Machine Learning
+* 🎓 B.Tech CSE (AI & ML) Student at UPES
+* 💻 Focused on C, Python, Linux & DSA
+* 🌱 Currently learning Data Structures, Shell Scripting, and Git
+* 🔥 Maintaining a consistent GitHub coding streak
+* 🤝 Open to Freelance Opportunities, Collaborations, and Open Source Contributions
+* 📍 Always learning and improving through hands-on coding
+
+---
+
+## 🛠️ Tech Stack
+
+![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge\&logo=c)
+![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge\&logo=python)
+![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge\&logo=linux)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
+![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 ---
 
 ## 📂 Featured Repositories
 
-💻 **[C Programming](https://github.com/Drishti06Sharma/Drishti06Sharma)**  
-Programming fundamentals, logic-building exercises, and practice programs.
+### 💻 C Programming
 
-🧠 **[Data Structures & Algorithms](https://github.com/Drishti06Sharma/DSA)**  
-Fundamental Data Structures and Algorithms implemented in C.
+* **Drishti06Sharma** – C programming fundamentals, logic-building exercises, and practice programs.
 
-🔥 **[DSA 100 Days of Code](https://github.com/Drishti06Sharma/DSA-100-days-of-code)**  
-Daily DSA practice focused on consistency and problem-solving.
+### 🧠 Data Structures & Algorithms
 
-🐍 **[100 Days of Code](https://github.com/Drishti06Sharma/100-days-of-code)**  
-Daily coding challenges and programming exercises.
+* **DSA** – Fundamental Data Structures and Algorithms implemented in C.
+* **DSA-100-days-of-code** – Daily DSA practice to improve coding consistency and problem-solving skills.
 
-🐧 **[Linux](https://github.com/Drishti06Sharma/LINUX)**  
-Linux commands, shell scripting, and command-line practice.
+### 🐍 Python
 
-📚 **[Linux Learning](https://github.com/Drishti06Sharma/Linux_Learning)**  
-Structured Linux learning from basic to advanced concepts.
+* **100-days-of-code** – Daily coding challenges and programming exercises.
+* **PYTHON** *(Private)* – Personal Python practice and mini projects.
+
+### 🐧 Linux
+
+* **LINUX** – Linux commands, shell scripting, and command-line practice.
+* **Linux_Learning** – Structured Linux learning repository from beginner to advanced concepts.
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently Working On
 
-- Artificial Intelligence & Machine Learning
-- Data Structures & Algorithms
-- Linux & Shell Scripting
-- Cybersecurity Fundamentals
+* Strengthening Programming Fundamentals
+* Data Structures & Algorithms
+* Linux & Shell Scripting
+* Building Practical Projects
+* Maintaining a Daily GitHub Streak
 
 ---
 
 ## 🎯 Goals
 
-To continuously improve my technical skills, build practical projects, contribute to open-source, and gain industry experience through internships.
+* Become a Skilled Software Developer
+* Build Real-World Applications
+* Master Data Structures & Algorithms
+* Contribute to Open Source
+* Secure a Software Development Internship
+
+---
+
+## 🤝 Open To
+
+* 💼 Freelance Opportunities
+* 🤝 Technical Collaborations
+* 🌍 Open Source Contributions
+* 👨‍💻 Student Developer Communities
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma&show_icons=true&theme=default)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Drishti06Sharma)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma&layout=compact&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true\&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma\&layout=compact)
 
 ---
 
 ### 📫 Let's Connect
 
-I am always open to learning, collaborating on technical projects, and connecting with fellow developers and technology enthusiasts.
+I'm always excited to learn, collaborate, and work on meaningful projects. If you're interested in collaborating, discussing ideas, or exploring freelance opportunities, feel free to connect.
 
-⭐ Thanks for visiting my profile!
+⭐ Thank you for visiting my GitHub profile! 
