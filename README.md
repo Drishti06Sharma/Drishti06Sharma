@@ -1,19 +1,20 @@
 # 👋 Hi, I'm Drishti Sharma
 
-### Computer Science Student | Aspiring Software Developer
+### B.Tech CSE (AI & ML) Student at UPES | Exploring AI, Machine Learning & Cybersecurity
 
-Passionate about building strong programming fundamentals through **C, Python, Linux, and Data Structures & Algorithms (DSA)**. I enjoy solving problems, learning new technologies, and building projects that strengthen my software development skills.
+I am a Computer Science student passionate about building strong programming fundamentals and exploring emerging technologies. I am currently strengthening my skills in **Python, C, Linux, Data Structures & Algorithms, and Machine Learning** through consistent learning and hands-on practice.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Computer Science Student
-* 💻 Focused on C, Python, Linux & DSA
-* 🌱 Currently learning Data Structures, Shell Scripting, and Git
-* 🔥 Maintaining a consistent GitHub coding streak
-* 🤝 Open to Freelance Opportunities, Collaborations, and Open Source Contributions
-* 📍 Always learning and improving through hands-on coding
+* 🎓 B.Tech Computer Science & Engineering (AI & ML) Student at UPES
+* 💻 Building a strong foundation in Python, C, Linux & Data Structures
+* 🤖 Exploring Artificial Intelligence, Machine Learning & Cybersecurity
+* 🐧 Learning Linux, Shell Scripting, Git & GitHub
+* 🔥 Consistently practicing coding and problem-solving
+* 🌱 Interested in hands-on projects and continuous learning
+* 🤝 Open to technical collaborations and open-source contributions
 
 ---
 
@@ -23,7 +24,7 @@ Passionate about building strong programming fundamentals through **C, Python, L
 ![Python](https://img.shields.io/badge/Python-Programming-yellow?style=for-the-badge\&logo=python)
 ![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge\&logo=linux)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
 
 ---
 
@@ -36,52 +37,41 @@ Passionate about building strong programming fundamentals through **C, Python, L
 ### 🧠 Data Structures & Algorithms
 
 * **DSA** – Fundamental Data Structures and Algorithms implemented in C.
-* **DSA-100-days-of-code** – Daily DSA practice to improve coding consistency and problem-solving skills.
+* **DSA-100-days-of-code** – Daily DSA practice focused on consistency and problem-solving.
 
 ### 🐍 Python
 
 * **100-days-of-code** – Daily coding challenges and programming exercises.
-* **PYTHON** *(Private)* – Personal Python practice and mini projects.
 
-### 🐧 Linux
+### 🐧 Linux & Shell Scripting
 
 * **LINUX** – Linux commands, shell scripting, and command-line practice.
-* **Linux_Learning** – Structured Linux learning repository from beginner to advanced concepts.
+* **Linux_Learning** – Structured learning repository covering Linux concepts and practical command-line usage.
 
 ---
 
-## 🌱 Currently Working On
+## 🌱 Currently Learning
 
-* Strengthening Programming Fundamentals
+* Artificial Intelligence & Machine Learning
 * Data Structures & Algorithms
 * Linux & Shell Scripting
-* Building Practical Projects
-* Maintaining a Daily GitHub Streak
+* Python
+* Git & GitHub
+* Cybersecurity Fundamentals
 
 ---
 
 ## 🎯 Goals
 
-* Become a Skilled Software Developer
-* Build Real-World Applications
-* Master Data Structures & Algorithms
-* Contribute to Open Source
-* Secure a Software Development Internship
-
----
-
-## 🤝 Open To
-
-* 💼 Freelance Opportunities
-* 🤝 Technical Collaborations
-* 🌍 Open Source Contributions
-* 👨‍💻 Student Developer Communities
+* Build strong programming and problem-solving skills
+* Develop practical AI/ML projects
+* Explore Cybersecurity and emerging technologies
+* Contribute to open-source projects
+* Gain practical industry experience through internships
 
 ---
 
 ## 📊 GitHub Stats
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Drishti06Sharma)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true\&theme=default)
 
@@ -91,6 +81,7 @@ Passionate about building strong programming fundamentals through **C, Python, L
 
 ### 📫 Let's Connect
 
-I'm always excited to learn, collaborate, and work on meaningful projects. If you're interested in collaborating, discussing ideas, or exploring freelance opportunities, feel free to connect.
+I am always open to learning, collaborating on technical projects, and connecting with fellow developers and technology enthusiasts.
 
-⭐ Thank you for visiting my GitHub profile!
+⭐ Thanks for visiting my profile!
+
