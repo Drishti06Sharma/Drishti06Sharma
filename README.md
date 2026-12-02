@@ -1,516 +1,355 @@
-<div align="center">
+# DRISHTI SHARMA
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:2563eb&height=230&section=header&text=DRISHTI%20SHARMA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Artificial%20Intelligence%20%26%20Machine%20Learning&descAlignY=62&descSize=18"/>
+### Computer Science Engineer | AI & Machine Learning | Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=850&lines=Computer+Science+%7C+AI+%26+Machine+Learning;Python+%7C+C+%7C+Linux+%7C+DSA;Building+Projects+%7C+Exploring+AI;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80"/>
+\<div align="center">
 
-<br>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:172554,100:2563eb&height=220&section=header&text=DRISHTI%20SHARMA&fontSize=55&fontColor=ffffff&fontAlignY=45&desc=AI%20%26%20ML%20%7C%20COMPUTER%20SCIENCE%20%7C%20DEVELOPER&descAlignY=68&descSize=16](https://capsule-render.vercel.app/api?type=venom\&color=0:020617,50:172554,100:2563eb\&height=220\&section=header\&text=DRISHTI%20SHARMA\&fontSize=55\&fontColor=ffffff\&fontAlignY=45\&desc=AI%20%26%20ML%20%7C%20COMPUTER%20SCIENCE%20%7C%20DEVELOPER\&descAlignY=68\&descSize=16)"/>
 
-<a href="https://github.com/Drishti06Sharma">
-<img src="https://img.shields.io/badge/GitHub-Drishti06Sharma-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/Drishti06Sharma](https://github.com/Drishti06Sharma)"> \<img src="[https://img.shields.io/badge/GitHub-Explore%20Repositories-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20Repositories-0D1117?style=for-the-badge\&logo=github)"/> \</a> \<a href="[https://www.linkedin.com/in/drishti-sharma-6b06b3376/](https://www.linkedin.com/in/drishti-sharma-6b06b3376/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Drishti%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<br/>
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=Building+with+Code.;Exploring+Artificial+Intelligence.;Learning+Machine+Learning.;Understanding+Systems+%26+Algorithms.;Turning+Ideas+into+Projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=700\&color=58A6FF\&center=true\&vCenter=true\&width=800\&lines=Building+with+Code.;Exploring+Artificial+Intelligence.;Learning+Machine+Learning.;Understanding+Systems+%26+Algorithms.;Turning+Ideas+into+Projects)."/>
 
----
+\<br/>
 
-# 🧠 About Me
 
-Hey! I'm **Drishti Sharma**, a **B.Tech Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at UPES**.
+\
 
-I'm building my foundation across **core Computer Science and AI** — from programming and problem-solving to data structures, operating systems, networking, and machine learning.
 
-I enjoy going beyond just learning concepts. I like **experimenting with code, building projects, working in Linux, exploring how systems work, and turning what I learn into something practical.**
-
-### 💻 Areas I'm Exploring
-
-* 🧩 **Data Structures & Algorithms**
-* 🐍 **Python & C Programming**
-* 🤖 **Artificial Intelligence & Machine Learning**
-* 🐧 **Linux & Shell Scripting**
-* 🌐 **Computer Networks**
-* 📊 **Data Analysis & Visualization**
-* 🔧 **Git, GitHub & Development Workflows**
-* 🌱 **Open Source & Real-World Projects**
-
-Currently, I'm focused on strengthening my **Computer Science fundamentals** while gradually going deeper into **Machine Learning and AI**.
-
-> **Building a strong CS foundation today to engineer intelligent systems tomorrow. 🚀**
+\</div>
 
 ---
 
-# 🛠️ Tech Stack
-
-<div align="center">
-
-### 👨‍💻 Programming
-
-<img src="https://skillicons.dev/icons?i=python,c,bash"/>
-
-<br><br>
-
-### 🤖 AI • Data • Machine Learning
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn"/>
-
-<br><br>
-
-### 🐧 Systems & Development
-
-<img src="https://skillicons.dev/icons?i=linux,windows,vscode,jupyter"/>
-
-<br><br>
-
-### 🔧 Version Control
-
-<img src="https://skillicons.dev/icons?i=git,github"/>
-
-</div>
-
----
-
-# 🧩 Core Computer Science
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 💻 Programming
-
-* Python
-* C Programming
-* Bash / Shell Scripting
-* Problem Solving
-* Algorithmic Thinking
-* Programming Fundamentals
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧠 Data Structures & Algorithms
-
-* Arrays
-* Linked Lists
-* Stacks
-* Queues
-* Trees
-* Searching
-* Sorting
-* Complexity Analysis
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🐧 Operating Systems & Linux
-
-* Linux Fundamentals
-* Command Line
-* File Systems
-* Shell Commands
-* Bash Scripting
-* Terminal Workflows
-* Basic System Concepts
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌐 Computer Networks
-
-* Networking Fundamentals
-* OSI Model
-* TCP/IP
-* Network Types
-* Network Topologies
-* Ethernet
-* Switching
-* Performance Measures
-
-</td>
-
-</tr>
-</table>
-
----
-
-# 🤖 Artificial Intelligence & Machine Learning
-
-My primary specialization is **Artificial Intelligence & Machine Learning**, with a focus on understanding the fundamentals before moving into advanced AI systems.
-
-```text
-                    ARTIFICIAL INTELLIGENCE
-                              │
-                              ↓
-                     MACHINE LEARNING
-                              │
-          ┌───────────────────┼───────────────────┐
-          ↓                   ↓                   ↓
-     SUPERVISED         UNSUPERVISED        DATA PROCESSING
-          │                   │                   │
-     ┌────┼────┐         ┌────┴────┐        ┌────┼────┐
-     ↓    ↓    ↓         ↓         ↓        ↓    ↓    ↓
-   Linear Logistic      K-Means    PCA    NumPy Pandas
-   Reg.   Reg.
-     │
-     ├── KNN
-     ├── Decision Trees
-     └── Random Forest
-                              │
-                              ↓
-                       MODEL TRAINING
-                              │
-                 ┌────────────┼────────────┐
-                 ↓            ↓            ↓
-               Loss       Gradient      Evaluation
-             Functions     Descent       Metrics
-                              │
-                              ↓
-                        FUTURE FOCUS
-                              │
-              ┌───────────────┼───────────────┐
-              ↓               ↓               ↓
-         Deep Learning   Computer Vision    MLOps
-```
-
-### 🔬 Current ML Focus
-
-* Linear Regression
-* Logistic Regression
-* K-Nearest Neighbors
-* Decision Trees
-* Random Forest
-* K-Means Clustering
-* PCA
-* Gradient Descent
-* Loss Functions
-* Data Preprocessing
-* Model Evaluation
-* NumPy & Pandas
-* Scikit-learn
-
----
-
-# 🚀 Featured Projects
-
-## 🤖 Applied Machine Learning
-
-> Practical machine learning labs, assignments, notebooks and experiments.
-
-**Focus**
-
-`Python` `NumPy` `Pandas` `Scikit-learn` `Machine Learning`
-
-* Machine Learning algorithms
-* Data preprocessing
-* Regression & classification
-* Model training
-* Practical experiments
-* Jupyter notebooks
-
-<a href="https://github.com/Drishti06Sharma/Applied-Machine-Learning">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-## 🐍 Python
-
-> Python fundamentals, programming practice and mini projects.
-
-**Focus**
-
-`Python` `Problem Solving` `Programming`
-
-* Python fundamentals
-* Practice problems
-* Functions
-* Data structures
-* Programming exercises
-* Mini projects
-
-<a href="https://github.com/Drishti06Sharma/Python">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-## 🐧 Linux
-
-> Hands-on Linux learning, terminal practice and system fundamentals.
-
-**Focus**
-
-`Linux` `Terminal` `CLI`
-
-* Linux commands
-* File system
-* Terminal usage
-* Command-line utilities
-* Linux fundamentals
-
-<a href="https://github.com/Drishti06Sharma/LINUX">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-## ⚡ Shell Scripting
-
-> Bash scripting and automation experiments built while learning Linux.
-
-**Focus**
-
-`Bash` `Linux` `Automation`
-
-* Shell scripts
-* Command-line automation
-* Bash fundamentals
-* Linux workflows
-* Automation experiments
-
-<a href="https://github.com/Drishti06Sharma/LINUX_LEARNING">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-# 📈 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Drishti06Sharma&theme=tokyo-night&hide_border=true&area=true&custom_title=Drishti%27s%20Contribution%20Activity"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
-> 🐍 A visual representation of my GitHub contribution activity.
-
----
-
-# 🗺️ My Computer Science Journey
-
-```text
-2025
-│
-├── C Programming
-├── Problem Solving
-└── Git & GitHub
-│
-2026
-│
-├── Python
-├── Linux
-├── Shell Scripting
-├── Data Structures
-├── Computer Networks
-└── Machine Learning
-│
-NEXT
-│
-├── Deep Learning
-├── Computer Vision
-├── Natural Language Processing
-├── MLOps
-└── Open Source
-│
-FUTURE
-│
-└── AI Engineering 🚀
-```
-
----
-
-# 🧠 How I Learn
-
-```text
-       ┌─────────────┐
-       │    LEARN    │
-       └──────┬──────┘
-              ↓
-       ┌─────────────┐
-       │ EXPERIMENT  │
-       └──────┬──────┘
-              ↓
-       ┌─────────────┐
-       │    BUILD    │
-       └──────┬──────┘
-              ↓
-       ┌─────────────┐
-       │    DEBUG    │
-       └──────┬──────┘
-              ↓
-       ┌─────────────┐
-       │  DOCUMENT   │
-       └──────┬──────┘
-              ↓
-       ┌─────────────┐
-       │   IMPROVE   │
-       └──────┬──────┘
-              │
-              └───────────────→ REPEAT 🔄
-```
-
----
-
-# 🎯 2026 Goals
-
-| Area             | Goal                                      |
-| ---------------- | ----------------------------------------- |
-| 🐍 Python        | Strengthen programming & development      |
-| 🧩 DSA           | Improve problem-solving & algorithms      |
-| 🐧 Linux         | Improve systems & scripting skills        |
-| 🌐 Networks      | Strengthen networking fundamentals        |
-| 🤖 ML            | Build practical Machine Learning projects |
-| 🧠 Deep Learning | Start neural network fundamentals         |
-| 🌍 Open Source   | Make meaningful contributions             |
-| 🚀 AI Projects   | Build useful real-world applications      |
-
----
-
-# 🔮 What's Next?
-
-```text
-CURRENT
-│
-├── Computer Science Fundamentals
-├── Python
-├── C
-├── Linux
-├── DSA
-├── Computer Networks
-└── Machine Learning
-        │
-        ↓
-NEXT
-│
-├── Deep Learning
-├── Computer Vision
-├── NLP
-└── MLOps
-        │
-        ↓
-LONG TERM
-│
-└── AI ENGINEERING 🚀
-```
-
----
-
-# 💭 Developer Mindset
+## `01` — Developer Profile
 
 ```python
-def keep_building():
+class Developer:
 
-    while True:
+    def __init__(self):
+        self.name = "Drishti Sharma"
+        self.degree = "B.Tech Computer Science Engineering"
+        self.specialization = "Artificial Intelligence & Machine Learning"
+        self.university = "UPES, Dehradun"
 
-        learn()
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Software Development",
+            "Data Structures & Algorithms",
+            "Systems & Linux"
+        ]
 
-        practice()
+        self.current_focus = "Building practical technical skills"
 
-        build()
-
-        break_things()
-
-        debug()
-
-        improve()
-
-        repeat()
+    def mindset(self):
+        return "Learn → Experiment → Build → Debug → Improve"
 
 
-keep_building()
+me = Developer()
 ```
 
-> **Great systems are built one problem, one experiment and one improvement at a time.**
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning** at UPES.
+
+I enjoy understanding how technology works beneath the surface — from algorithms and operating systems to machine learning models and data-driven applications.
+
+My approach is simple: learn the fundamentals, experiment with ideas, build projects and continuously improve.
+
+**Currently exploring:** AI/ML Engineering • Software Development • Data Analytics • Core Computer Science.
 
 ---
 
-# 📚 Repository Map
+## `02` — Technical Arsenal
 
-| Repository                      | Focus                                       |
-| ------------------------------- | ------------------------------------------- |
-| 🤖 **Applied-Machine-Learning** | Machine Learning labs, notebooks & projects |
-| 🐍 **Python**                   | Python practice & programming               |
-| 🐧 **LINUX**                    | Linux learning & fundamentals               |
-| ⚡ **LINUX_LEARNING**            | Shell scripting & automation                |
+\<div align="center">
+
+### Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,c,bash&theme=dark](https://skillicons.dev/icons?i=python,c,bash\&theme=dark)"/>
+
+### AI / Machine Learning / Data
+
+\<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark](https://skillicons.dev/icons?i=numpy,pandas,sklearn\&theme=dark)"/>
+
+### Development Environment
+
+\<img src="[https://skillicons.dev/icons?i=linux,windows,vscode,jupyter&theme=dark](https://skillicons.dev/icons?i=linux,windows,vscode,jupyter\&theme=dark)"/>
+
+### Version Control
+
+\<img src="[https://skillicons.dev/icons?i=git,github&theme=dark](https://skillicons.dev/icons?i=git,github\&theme=dark)"/>
+
+\</div>
+
+### Core Competencies
+
+| Domain           | Technologies & Concepts                     |
+| ---------------- | ------------------------------------------- |
+| Programming      | Python, C, Bash                             |
+| Data Structures  | Arrays, Linked Lists, Stacks, Queues, Trees |
+| Algorithms       | Searching, Sorting, Complexity Analysis     |
+| Machine Learning | Regression, Classification, Clustering      |
+| Data Processing  | NumPy, Pandas                               |
+| Systems          | Linux, Shell Scripting, OS Fundamentals     |
+| Networking       | OSI, TCP/IP, Network Fundamentals           |
+| Development      | Git, GitHub, VS Code, Jupyter               |
 
 ---
 
-# 🌱 What You'll Find Here
+## `03` — AI & Machine Learning
 
-```text
-📂 Machine Learning
-   ├── Experiments
-   ├── Notebooks
-   ├── Algorithms
-   └── Projects
+\<div align="center">
 
-📂 Python
-   ├── Programs
-   ├── Practice
-   └── Mini Projects
+\<img src="[https://img.shields.io/badge/DOMAIN-Artificial%20Intelligence-7C3AED?style=for-the-badge](https://img.shields.io/badge/DOMAIN-Artificial%20Intelligence-7C3AED?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/FOCUS-Machine%20Learning-2563EB?style=for-the-badge](https://img.shields.io/badge/FOCUS-Machine%20Learning-2563EB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/TOOLS-Scikit--learn-F7931E?style=for-the-badge](https://img.shields.io/badge/TOOLS-Scikit--learn-F7931E?style=for-the-badge)"/>
 
-📂 Linux
-   ├── Commands
-   ├── Notes
-   └── Experiments
+\</div>
 
-📂 Shell Scripting
-   ├── Bash Scripts
-   └── Automation
+### Machine Learning Knowledge Map
 
-📂 Computer Science
-   ├── Data Structures
-   ├── Algorithms
-   └── Networking
+```mermaid
+flowchart TD
+    A[Artificial Intelligence] --> B[Machine Learning]
+    B --> C[Supervised Learning]
+    B --> D[Unsupervised Learning]
+    B --> E[Data Processing]
+
+    C --> F[Linear Regression]
+    C --> G[Logistic Regression]
+    C --> H[KNN]
+    C --> I[Decision Trees]
+    C --> J[Random Forest]
+
+    D --> K[K-Means]
+    D --> L[PCA]
+
+    E --> M[NumPy]
+    E --> N[Pandas]
+
+    F --> O[Model Training & Evaluation]
+    G --> O
+    H --> O
+    I --> O
+    J --> O
+    K --> O
+```
+
+### Current Learning Areas
+
+- Regression and Classification
+- Decision Trees and Random Forest
+- K-Nearest Neighbors
+- K-Means Clustering
+- Principal Component Analysis
+- Gradient Descent and Loss Functions
+- Data Preprocessing
+- Model Evaluation
+- Scikit-learn and Data Analysis
+
+**Exploring next:** Deep Learning, Computer Vision, NLP and MLOps.
+
+---
+
+## `04` — Featured Projects
+
+### 01. Applied Machine Learning
+
+\<a href="[https://github.com/Drishti06Sharma/Applied-Machine-Learning](https://github.com/Drishti06Sharma/Applied-Machine-Learning)">
+\<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+Practical implementation of machine learning concepts through experiments, assignments and Jupyter notebooks.
+
+**Tech Stack:** Python • NumPy • Pandas • Scikit-learn
+
+**Focus Areas**
+
+- Machine Learning algorithms
+- Regression and Classification
+- Data preprocessing
+- Model training and evaluation
+- Practical experiments
+
+---
+
+### 02. Python Programming
+
+\<a href="[https://github.com/Drishti06Sharma/Python](https://github.com/Drishti06Sharma/Python)">
+\<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+A collection of Python programming exercises, fundamental concepts and mini projects.
+
+**Tech Stack:** Python
+
+**Focus Areas**
+
+- Programming fundamentals
+- Functions and data structures
+- Problem-solving
+- Programming exercises
+
+---
+
+### 03. Linux & Systems
+
+\<a href="[https://github.com/Drishti06Sharma/LINUX](https://github.com/Drishti06Sharma/LINUX)">
+\<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+Hands-on exploration of Linux environments, command-line utilities and operating system fundamentals.
+
+**Tech Stack:** Linux • Terminal • CLI
+
+**Focus Areas**
+
+- Linux commands
+- File systems
+- Command-line operations
+- System fundamentals
+
+---
+
+### 04. Shell Scripting & Automation
+
+\<a href="[https://github.com/Drishti06Sharma/LINUX_LEARNING](https://github.com/Drishti06Sharma/LINUX_LEARNING)">
+\<img src="[https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+
+Practical shell scripting exercises and automation experiments.
+
+**Tech Stack:** Bash • Linux
+
+**Focus Areas**
+
+- Shell scripting
+- Command-line automation
+- Bash fundamentals
+- Linux workflows
+
+---
+
+## `05` — GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Drishti06Sharma&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Drishti06Sharma\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Drishti06Sharma\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Drishti06Sharma&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Drishti06Sharma\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+### Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Drishti06Sharma&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Drishti06Sharma\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity)"/>
+
+\</div>
+
+---
+
+## `06` — Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+
+**Every contribution is a step forward.**
+
+\</div>
+
+---
+
+## `07` — Development Roadmap
+
+```mermaid
+flowchart TD
+    A[Computer Science Fundamentals] --> B[Programming & DSA]
+    B --> C[Linux & Systems]
+    C --> D[Machine Learning]
+    D --> E[Practical AI Projects]
+    E --> F[Deep Learning]
+    F --> G[Computer Vision & NLP]
+    G --> H[MLOps & AI Engineering]
+
+    style A fill:#172554,color:#fff
+    style D fill:#312e81,color:#fff
+    style H fill:#1e3a8a,color:#fff
+```
+
+| Phase   | Learning Goals                          |
+| ------- | --------------------------------------- |
+| Current | Python, C, DSA, Linux, Machine Learning |
+| Next    | Deep Learning, Computer Vision, NLP     |
+| Future  | MLOps, AI Engineering, Open Source      |
+
+---
+
+## `08` — My Development Workflow
+
+\<div align="center">
+
+| Stage | Process                |
+| ----- | ---------------------- |
+| 01    | Understand the problem |
+| 02    | Research and explore   |
+| 03    | Design an approach     |
+| 04    | Write and test code    |
+| 05    | Debug and optimize     |
+| 06    | Document and improve   |
+
+\</div>
+
+```bash
+$ initialize developer
+
+[OK] Learn fundamentals
+[OK] Experiment with ideas
+[OK] Build practical projects
+[OK] Debug and optimize
+
+$ execute --continuous
+
+STATUS: ALWAYS LEARNING
 ```
 
 ---
 
-# 🌐 Connect With Me
+## `09` — 2026 Technical Goals
 
-<div align="center">
-
-<a href="https://github.com/Drishti06Sharma">
-<img src="https://img.shields.io/badge/GitHub-Drishti06Sharma-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Drishti%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+- [ ] Strengthen Data Structures & Algorithms
+- [ ] Build more practical Machine Learning projects
+- [ ] Improve software development fundamentals
+- [ ] Explore Deep Learning
+- [ ] Develop stronger problem-solving skills
+- [ ] Contribute to Open Source
+- [ ] Explore real-world AI applications
 
 ---
 
-<div align="center">
+## `10` — Let's Connect
 
-### 💙 Thanks for visiting my profile!
+\<div align="center">
 
-**`Learn • Build • Debug • Improve • Repeat`**
+\<a href="[https://github.com/Drishti06Sharma](https://github.com/Drishti06Sharma)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<br>
+\<a href="[https://www.linkedin.com/in/drishti-sharma-6b06b3376/](https://www.linkedin.com/in/drishti-sharma-6b06b3376/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:2563eb&height=140&section=footer"/>
+\<br/>\<br/>
 
-</div>
+### `LEARN. BUILD. DEBUG. IMPROVE.`
+
+**Engineering ideas into reality, one project at a time.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:2563eb&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:172554,100:2563eb\&height=130\&section=footer)"/>
+
+\</div>
